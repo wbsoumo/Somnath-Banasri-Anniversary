@@ -32,8 +32,9 @@ online-invitation-card/
 │   ├── index-CWei9tAn.js    # Compiled React + GSAP application logic
 │   └── index-VTS40Rz6.css   # Stylesheet
 ├── index.html               # Main entry HTML
-├── server.js                # Node.js server with HTTP 206 Partial Content (Audio/Video Range streaming)
+├── local-server.js          # Node.js server with HTTP 206 Partial Content (Audio/Video Range streaming)
 ├── server.py                # Python 3 alternative server
+├── vercel.json              # Vercel static deployment configuration
 ├── package.json             # NPM package scripts
 └── README.md                # Documentation
 ```
@@ -44,7 +45,7 @@ online-invitation-card/
 ```bash
 npm start
 # or
-node server.js
+node local-server.js
 ```
 Then visit **http://localhost:3000** in your browser.
 
@@ -53,6 +54,13 @@ Then visit **http://localhost:3000** in your browser.
 python3 server.py
 ```
 Then visit **http://localhost:3000** in your browser.
+
+## ☁️ Deploying to Vercel
+This repository is configured for 1-click static deployment on Vercel:
+1. Push to your GitHub repository.
+2. In Vercel, click **Import** and select the repository.
+3. Framework Preset: Leave as **Other** (Root directory `./`, no build command needed).
+4. Click **Deploy**. Vercel will serve all assets directly via its global Edge CDN with full video/audio streaming support.
 
 ### Option 3: Custom Port
 ```bash

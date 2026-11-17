@@ -1,11 +1,11 @@
 {
   "name": "online-invitation-card",
   "version": "1.0.0",
-  "description": "Bengali Wedding Online Invitation Card (Ahana & Ritwik)",
-  "main": "server.js",
+  "description": "Bengali Wedding Online Invitation Card (Rahul & Priya)",
   "scripts": {
-    "start": "node server.js",
-    "serve": "node server.js",
+    "start": "node local-server.js",
+    "serve": "node local-server.js",
+    "dev": "node local-server.js",
     "python": "python3 server.py"
   },
   "keywords": [
@@ -17,4 +17,3 @@
   "author": "",
   "license": "ISC"
 }
-
