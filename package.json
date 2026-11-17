@@ -1,0 +1,20 @@
+{
+  "name": "online-invitation-card",
+  "version": "1.0.0",
+  "description": "Bengali Wedding Online Invitation Card (Ahana & Ritwik)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "serve": "node server.js",
+    "python": "python3 server.py"
+  },
+  "keywords": [
+    "wedding-invitation",
+    "online-card",
+    "react",
+    "gsap"
+  ],
+  "author": "",
+  "license": "ISC"
+}
+

@@ -1,0 +1,99 @@
+{
+  "couple": {
+    "initials": ["A", "R"],
+    "bride": {
+      "first": "Ahana",
+      "full": "Ahana Sen",
+      "parents": "Mitali & Subrata Sen",
+      "parentsBn": "মিতালি ও সুব্রত সেনের মেয়ে",
+      "about": "স্কুলে ফিজিক্স পড়ায়, আর রবীন্দ্রসংগীত ধরলে ঘরটা চুপ হয়ে যায়।"
+    },
+    "groom": {
+      "first": "Ritwik",
+      "full": "Ritwik Mukherjee",
+      "parents": "Rupa & Debashis Mukherjee",
+      "parentsBn": "রূপা ও দেবাশিস মুখার্জির ছেলে",
+      "about": "পেশায় আর্কিটেক্ট। ইস্টবেঙ্গল হারলে সেদিন আর ফোন ধরে না।"
+    }
+  },
+  "houses": "Sen bari · Mukherjee bari",
+  "families": "সেন ও মুখার্জি পরিবার",
+  "wedding": {
+    "startISO": "2027-01-22T19:00:00+05:30",
+    "endISO": "2027-01-23T00:30:00+05:30",
+    "weekday": "Friday",
+    "dateLine": "Friday, 22 January 2027",
+    "short": "22 · 01 · 2027",
+    "city": "Kolkata",
+    "bnDay": "শুক্রবার",
+    "bnDate": "২২শে জানুয়ারি",
+    "bnYear": "২০২৭",
+    "bnLagna": "শুভ লগ্ন রাত ৯টা ১২ মিনিট",
+    "lagna": "9:12 PM",
+    "month": "January",
+    "year": 2027,
+    "monthIndex": 0,
+    "day": 22
+  },
+  "venue": {
+    "name": "Golap Bagan Banquet",
+    "address": "Behala, Kolkata",
+    "mapQuery": "Behala, Kolkata",
+    "note": "পার্কিং আছে, গেটে বললেই দেখিয়ে দেবে।"
+  },
+  "events": [
+    {
+      "bn": "আশীর্বাদ",
+      "en": "Ashirbad",
+      "img": "event-ashirbad",
+      "when": "Wednesday, 20 January · 11:00 AM",
+      "where": "Sen bari, Behala",
+      "mapQuery": "Behala, Kolkata",
+      "note": "ধান-দুব্বো আর অনেকটা আশীর্বাদ নিয়ে আসবেন।"
+    },
+    {
+      "bn": "গায়ে হলুদ",
+      "en": "Gaye Holud",
+      "img": "event-holud",
+      "when": "Friday, 22 January · 8:00 AM",
+      "where": "দু'বাড়িতেই",
+      "mapQuery": "Behala, Kolkata",
+      "note": "পুরোনো জামা পরে আসাই ভালো, হলুদ লাগবেই।"
+    },
+    {
+      "bn": "বিয়ে",
+      "en": "Biye",
+      "img": "event-biye",
+      "when": "Friday, 22 January · 7:00 PM",
+      "where": "Golap Bagan Banquet, Behala",
+      "mapQuery": "Behala, Kolkata",
+      "note": "লগ্ন রাত ৯টা ১২-য়।"
+    },
+    {
+      "bn": "বৌভাত",
+      "en": "Boubhat",
+      "img": "event-boubhat",
+      "when": "Sunday, 24 January · 7:30 PM",
+      "where": "Mukherjee bari, Salt Lake",
+      "mapQuery": "Salt Lake, Kolkata",
+      "note": "ভাত-কাপড়ের পর জমিয়ে খাওয়াদাওয়া।"
+    }
+  ],
+  "gallery": [
+    { "place": "Prinsep Ghat", "caption": "প্রথম দেখা", "img": "kolkata-1" },
+    { "place": "College Street", "caption": "পুরোনো বইয়ের গন্ধ", "img": "kolkata-2" },
+    { "place": "Howrah Bridge", "caption": "নৌকায়, সূর্য ডোবার আগে", "img": "kolkata-3" },
+    { "place": "Victoria Memorial", "caption": "শীতের দুপুর", "img": "kolkata-4" },
+    { "place": "Shobhabazar Rajbari", "caption": "যেখানে হ্যাঁ বলা", "img": "kolkata-5" }
+  ],
+  "dressCode": {
+    "line": "লাল, সোনালি আর আইভরি। শাড়ি-পাঞ্জাবি হলে তো কথাই নেই।",
+    "swatches": [
+      { "name": "Oxblood", "hex": "#4a0a12" },
+      { "name": "Crimson", "hex": "#9e1b2b" },
+      { "name": "Gold", "hex": "#c9a24a" },
+      { "name": "Ivory", "hex": "#f3e9d6" }
+    ]
+  }
+}
+
