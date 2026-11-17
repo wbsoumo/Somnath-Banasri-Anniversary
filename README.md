@@ -1,4 +1,4 @@
-# Online Invitation Card (শুভ বিবাহ · Ahana & Ritwik)
+# Online Invitation Card (শুভ বিবাহ · Rahul & Priya)
 
 Complete local mirror and deployment of the wedding invitation card web application.
 
