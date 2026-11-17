@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "description": "Bengali Wedding Online Invitation Card (Rahul & Priya)",
   "scripts": {
-    "build": "echo 'Static build ready'",
+    "build": "mkdir -p dist && cp -r index.html assets favicon.ico dist/ 2>/dev/null || true",
     "start": "node local-server.js",
     "serve": "node local-server.js",
     "dev": "node local-server.js",
