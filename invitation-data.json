@@ -1,99 +1,71 @@
 {
+  "occasion": "Happy Anniversary",
   "couple": {
-    "initials": ["P", "R"],
-    "bride": {
-      "first": "Priya",
-      "full": "Priya Sen",
-      "parents": "Mitali & Subrata Sen",
-      "parentsBn": "মিতালি ও সুব্রত সেনের মেয়ে",
-      "about": "স্কুলে ফিজিক্স পড়ায়, আর রবীন্দ্রসংগীত ধরলে ঘরটা চুপ হয়ে যায়।"
+    "initials": ["S", "B"],
+    "husband": {
+      "first": "Somnath",
+      "full": "Somnath Banik",
+      "family": "Banik Bari, Shyamnagar"
     },
-    "groom": {
-      "first": "Rahul",
-      "full": "Rahul Mukherjee",
-      "parents": "Rupa & Debashis Mukherjee",
-      "parentsBn": "রূপা ও দেবাশিস মুখার্জির ছেলে",
-      "about": "পেশায় আর্কিটেক্ট। ইস্টবেঙ্গল হারলে সেদিন আর ফোন ধরে না।"
+    "wife": {
+      "first": "Banasri",
+      "full": "Banasri Banik",
+      "family": "Banik Bari, Shyamnagar"
     }
   },
-  "houses": "Sen bari · Mukherjee bari",
-  "families": "সেন ও মুখার্জি পরিবার",
-  "wedding": {
-    "startISO": "2027-01-22T19:00:00+05:30",
-    "endISO": "2027-01-23T00:30:00+05:30",
-    "weekday": "Friday",
-    "dateLine": "Friday, 22 January 2027",
-    "short": "22 · 01 · 2027",
-    "city": "Kolkata",
-    "bnDay": "শুক্রবার",
-    "bnDate": "২২শে জানুয়ারি",
+  "houses": "Banik Bari · Shyamnagar",
+  "families": [
+    "Somnath Banik",
+    "Banasri Banik",
+    "Debasish Banik",
+    "Bapi Banik",
+    "Beauity Banik",
+    "Maya Banik"
+  ],
+  "event": {
+    "startISO": "2027-01-14T19:00:00+05:30",
+    "endISO": "2027-01-14T23:30:00+05:30",
+    "weekday": "Thursday",
+    "dateLine": "Thursday, 14 January 2027",
+    "short": "14 · 01 · 2027",
+    "city": "Shyamnagar",
+    "bnDay": "বৃহস্পতিবার",
+    "bnDate": "১৪ই জানুয়ারি",
     "bnYear": "২০২৭",
-    "bnLagna": "শুভ লগ্ন রাত ৯টা ১২ মিনিট",
-    "lagna": "9:12 PM",
     "month": "January",
     "year": 2027,
     "monthIndex": 0,
-    "day": 22
+    "day": 14
   },
   "venue": {
-    "name": "Golap Bagan Banquet",
-    "address": "Behala, Kolkata",
-    "mapQuery": "Behala, Kolkata",
-    "note": "পার্কিং আছে, গেটে বললেই দেখিয়ে দেবে।"
+    "name": "Shyamnagar 1no Gurdaha",
+    "address": "Pin 743127, West Bengal",
+    "mapQuery": "Gurdaha, Shyamnagar, West Bengal 743127",
+    "note": "আপনাদের সবার উপস্থিতি ও আশীর্বাদ আমাদের একান্ত কাম্য।"
   },
   "events": [
     {
-      "bn": "আশীর্বাদ",
-      "en": "Ashirbad",
+      "bn": "সান্ধ্য উৎসব",
+      "en": "Evening Celebration",
       "img": "event-ashirbad",
-      "when": "Wednesday, 20 January · 11:00 AM",
-      "where": "Sen bari, Behala",
-      "mapQuery": "Behala, Kolkata",
-      "note": "ধান-দুব্বো আর অনেকটা আশীর্বাদ নিয়ে আসবেন।"
+      "when": "Thursday, 14 January · 7:00 PM",
+      "where": "Shyamnagar 1no Gurdaha, Pin 743127",
+      "mapQuery": "Gurdaha, Shyamnagar, West Bengal 743127",
+      "note": "আপনাদের ভালোবাসা ও আশীর্বাদ নিয়ে চলে আসুন।"
     },
     {
-      "bn": "গায়ে হলুদ",
-      "en": "Gaye Holud",
-      "img": "event-holud",
-      "when": "Friday, 22 January · 8:00 AM",
-      "where": "দু'বাড়িতেই",
-      "mapQuery": "Behala, Kolkata",
-      "note": "পুরোনো জামা পরে আসাই ভালো, হলুদ লাগবেই।"
-    },
-    {
-      "bn": "বিয়ে",
-      "en": "Biye",
-      "img": "event-biye",
-      "when": "Friday, 22 January · 7:00 PM",
-      "where": "Golap Bagan Banquet, Behala",
-      "mapQuery": "Behala, Kolkata",
-      "note": "লগ্ন রাত ৯টা ১২-য়।"
-    },
-    {
-      "bn": "বৌভাত",
-      "en": "Boubhat",
+      "bn": "প্রীতিভোজ",
+      "en": "Anniversary Dinner",
       "img": "event-boubhat",
-      "when": "Sunday, 24 January · 7:30 PM",
-      "where": "Mukherjee bari, Salt Lake",
-      "mapQuery": "Salt Lake, Kolkata",
-      "note": "ভাত-কাপড়ের পর জমিয়ে খাওয়াদাওয়া।"
+      "when": "Thursday, 14 January · 8:30 PM",
+      "where": "Shyamnagar 1no Gurdaha, Pin 743127",
+      "mapQuery": "Gurdaha, Shyamnagar, West Bengal 743127",
+      "note": "পরিবার ও প্রিয়জনদের সাথে আনন্দঘন সন্ধ্যা ও খাওয়াদাওয়া।"
     }
   ],
   "gallery": [
-    { "place": "Prinsep Ghat", "caption": "প্রথম দেখা", "img": "kolkata-1" },
-    { "place": "College Street", "caption": "পুরোনো বইয়ের গন্ধ", "img": "kolkata-2" },
-    { "place": "Howrah Bridge", "caption": "নৌকায়, সূর্য ডোবার আগে", "img": "kolkata-3" },
-    { "place": "Victoria Memorial", "caption": "শীতের দুপুর", "img": "kolkata-4" },
-    { "place": "Shobhabazar Rajbari", "caption": "যেখানে হ্যাঁ বলা", "img": "kolkata-5" }
-  ],
-  "dressCode": {
-    "line": "লাল, সোনালি আর আইভরি। শাড়ি-পাঞ্জাবি হলে তো কথাই নেই।",
-    "swatches": [
-      { "name": "Oxblood", "hex": "#4a0a12" },
-      { "name": "Crimson", "hex": "#9e1b2b" },
-      { "name": "Gold", "hex": "#c9a24a" },
-      { "name": "Ivory", "hex": "#f3e9d6" }
-    ]
-  }
+    { "place": "Somnath & Banasri", "caption": "Happy Anniversary", "img": "gallery-1" },
+    { "place": "Banasri Banik", "caption": "শুভ বিবাহবার্ষিকী", "img": "gallery-2" },
+    { "place": "Somnath Banik", "caption": "14 January 2027", "img": "gallery-3" }
+  ]
 }
-

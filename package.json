@@ -1,16 +1,16 @@
 {
-  "name": "online-invitation-card",
+  "name": "somnath-banasri-anniversary",
   "version": "1.0.0",
-  "description": "Bengali Wedding Online Invitation Card (Rahul & Priya)",
+  "description": "Happy Anniversary Online Invitation Card (Somnath Banik & Banasri Banik)",
   "scripts": {
-    "build": "mkdir -p dist && cp -r index.html assets favicon.ico dist/ 2>/dev/null || true",
+    "build": "rm -rf dist && mkdir -p dist && cp -r index.html assets favicon.ico dist/ && rm -rf \"dist/assets/new imgs\"",
     "start": "node local-server.js",
     "serve": "node local-server.js",
     "dev": "node local-server.js",
     "python": "python3 server.py"
   },
   "keywords": [
-    "wedding-invitation",
+    "anniversary-invitation",
     "online-card",
     "react",
     "gsap"
